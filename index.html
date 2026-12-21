@@ -10,25 +10,25 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="1AGE Plus">
 <meta name="twitter:description" content="Optional monthly membership for your 1AGE Page account."><meta name="twitter:image" content="https://1age.plus/share.png">
 <link rel="stylesheet" href="/member.css"><script type="module" src="/member.mjs"></script>
-</head><body>
-<header><a class="brand" href="https://1age.com/" aria-label="1AGE home"><img src="/shared/1age-logo.svg" alt="1AGE">Plus</a>
-<button id="share" aria-live="polite">Share <span aria-hidden="true">↗</span></button></header>
+<script type="module" src="/shared/app-menu.mjs"></script></head><body>
+<header><h1><app-menu></app-menu>Plus</h1>
+<button id="share" aria-live="polite">Share</button></header>
 <main>
-<div class="offer">
-<p class="eyebrow" id="label">Membership</p>
-<h1>1AGE <em>Plus</em></h1>
-<div class="rate"><strong id="price">$3.33</strong> <span id="period">per month</span></div>
-<p class="saving" id="saving" hidden></p>
-<p id="terms">Membership renews monthly with your approval. No automatic wallet charges.</p>
+<section class="offer">
+<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 16v32M16 32h32" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>
+<p id="label">Membership</p>
+<div class="rate"><del id="standard" hidden>$3.33</del> <strong id="price">$3.33</strong><span id="period">/month</span></div>
+<p id="saving" hidden></p>
+<p id="terms">Each monthly renewal requires your approval.</p>
 <p id="deadline"></p>
-</div>
+</section>
 <section id="join" aria-label="Your membership">
-<div class="pass"><img src="/shared/1age-logo.svg" alt="1AGE"><b>PLUS</b><span id="status">MEMBERSHIP</span><svg aria-hidden="true" viewBox="0 0 160 160"><defs><path id="mark" d="M64 6H96V64H154V96H96V154H64V96H6V64H64Z"/></defs><g transform="rotate(-16 80 80)"><use href="#mark" x="10" y="13"/><use href="#mark" x="6" y="8"/><use href="#mark" x="3" y="4"/><use href="#mark" fill="#1bfd9c"/></g></svg></div>
+<span id="status" hidden></span>
 <iframe title="Manage your Page membership" id="member" src="https://1age.page/identity/plus.html"></iframe>
-<a class="fallback" href="https://1age.page/identity/plus.html" target="_blank" rel="noopener">Open account in a separate tab ↗</a>
+<a class="fallback" href="https://1age.page/identity/plus.html" target="_blank" rel="noopener">Open account in a separate tab</a>
 </section>
 </main>
-<footer><div><strong>Payment information</strong><p>Checkout is closed. No membership benefits have been announced. Free Page accounts remain available.</p></div>
+<footer><details><summary>Payment details · Checkout closed</summary><div><strong>Payment information</strong><p>Checkout is closed. No membership benefits have been announced. Free Page accounts remain available.</p></div>
 <div><strong>Wallet approval</strong><p>When available, payment will require USDC on Solana and a compatible wallet such as Phantom. Network fees may apply.</p></div>
-<nav id="legal" aria-label="Merchant and support"><a href="https://1age.page/">1AGE Page ↗</a></nav></footer>
+<nav id="legal" aria-label="Merchant and support"><a href="https://1age.page/">1AGE Page</a></nav></details></footer>
 </body></html>
