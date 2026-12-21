@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /$
+Disallow: /checkout/
+Disallow: /application.html
+Disallow: /legacy-entrance.html
